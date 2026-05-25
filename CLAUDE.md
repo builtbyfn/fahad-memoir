@@ -20,7 +20,7 @@ All pages share `styles.css` and `script.js`.
 - **GitHub Pages** hosting — `.github/workflows/pages.yml` deploys on push to `master`
 
 Live site: https://fahadnoor001.github.io/fahad-memoir/
-Intended custom domain: `fahadnoor.ai`
+Intended custom domain: `fahadnoor.com` (fahadnoor.ai redirects to .com via Cloudflare Redirect Rule)
 
 ## Design language — "The Index"
 

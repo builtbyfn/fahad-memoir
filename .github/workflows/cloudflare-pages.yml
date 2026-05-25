@@ -1,0 +1,28 @@
+name: Deploy to Cloudflare Pages (fahadnoor.com)
+
+# Manual trigger only — do not enable push/schedule until fahadnoor.com is
+# registered in Cloudflare and the CF Pages project is created.
+on:
+  workflow_dispatch:
+    inputs:
+      confirm:
+        description: "Type YES to confirm deploy to production (fahadnoor.com)"
+        required: true
+        default: ""
+
+jobs:
+  deploy:
+    name: Deploy to Cloudflare Pages
+    runs-on: ubuntu-latest
+    if: ${{ github.event.inputs.confirm == 'YES' }}
+
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Deploy to Cloudflare Pages
+        uses: cloudflare/wrangler-action@v3
+        with:
+          apiToken: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+          accountId: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+          command: pages deploy . --project-name=fahadnoor-com --branch=production
