@@ -2,7 +2,8 @@
 
 Personal memoir and digital business card for Fahad Noor Mohammed. A hand-crafted static website — no build step, no framework, no dependencies.
 
-**Live site:** https://fahadnoor001.github.io/fahad-memoir/
+**Beta (GitHub Pages):** https://builtbyfn.github.io/fahad-memoir/
+**Production (Cloudflare Pages):** https://fahadnoor.com *(not yet live — deploy manually when ready)*
 
 ## Stack
 
@@ -27,7 +28,7 @@ Personal memoir and digital business card for Fahad Noor Mohammed. A hand-crafte
 
 ### Run the dev preview
 ```bash
-git clone https://github.com/fahadnoor001/fahad-memoir.git
+git clone https://github.com/builtbyfn/fahad-memoir.git
 cd fahad-memoir
 node server.js
 ```
