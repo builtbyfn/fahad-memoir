@@ -19,7 +19,7 @@ All pages share `styles.css` and `script.js`.
 - **No package.json** by design
 - **GitHub Pages** hosting — `.github/workflows/pages.yml` deploys on push to `master`
 
-Live site: https://fahadnoor001.github.io/fahad-memoir/
+Live site: https://builtbyfn.github.io/fahad-memoir/
 Intended custom domain: `fahadnoor.ai`
 
 ## Design language — "The Index"
